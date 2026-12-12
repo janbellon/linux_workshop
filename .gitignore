@@ -8,3 +8,6 @@ cache/
 .build/
 .bash_history
 .viminfo
+.lock
+build.log
+live-image-amd64.netboot.tar

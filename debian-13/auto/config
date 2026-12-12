@@ -9,7 +9,6 @@ lb config noauto \
   --binary-images netboot \
   --debian-installer none \
   --firmware-chroot true \
-  --apt-recommends true \
-  --iso-volume "DEBIAN_GNOME" \
+  --apt-recommends false \
   --bootappend-live "boot=live components quiet splash locales=fr_FR.UTF-8 keyboard-layouts=fr timezone=Europe/Paris" \
   "${@}"
