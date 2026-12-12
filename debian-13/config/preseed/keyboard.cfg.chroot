@@ -1,0 +1,2 @@
+keyboard-configuration keyboard-configuration/xkb-keymap select fr
+keyboard-configuration keyboard-configuration/layoutcode string fr

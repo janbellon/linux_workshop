@@ -1,0 +1,10 @@
+*.squashfs
+rootfs/
+chroot/
+binary/
+chroot.*
+cache/
+.ssh/
+.build/
+.bash_history
+.viminfo
