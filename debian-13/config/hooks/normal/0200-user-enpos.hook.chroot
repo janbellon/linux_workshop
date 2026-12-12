@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+G=""
+for g in audio cdrom dip floppy video plugdev netdev sudo wireshark; do
+  getent group "$g" >/dev/null && G="$G,$g"
+done
+useradd -m -s /bin/bash -c "Enpos" -G "${G#,}" enpos
+echo 'enpos:enpos' | chpasswd

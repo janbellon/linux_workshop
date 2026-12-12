@@ -14,6 +14,10 @@ Install live-build
 ```bash
 apt update && apt install live-build -y
 ```
+Create the configuration
+```bash
+lb config
+```
 Launch the build
 ```bash
 rm build.log && lb build 2>&1 | tee build.log
